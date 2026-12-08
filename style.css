@@ -101,11 +101,13 @@ body {
     border-bottom: 1px solid rgba(255, 255, 255, .6);
     padding-bottom: 7px;
     transition: .3s;
+    font-weight: 600;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
 }
 
 .header-link:hover {
-    color: var(--accent);
-    border-color: var(--accent);
+    color: #fff;
+    transform: translateY(-2px);
 }
 
 /* MAIN CONTENT */
@@ -115,14 +117,14 @@ body {
     left: 8%;
     top: 50%;
     transform: translateY(-45%);
-    width: min(650px, 75%);
+    width: min(800px, 85%);
 }
 
 .eyebrow {
     display: flex;
     align-items: center;
     gap: 12px;
-    margin-bottom: 25px;
+    margin-top: 25px;
     color: #ddd;
     font-size: 10px;
     letter-spacing: 4px;
@@ -238,6 +240,37 @@ h1 span {
     letter-spacing: 2px;
     color: rgba(255, 255, 255, .65);
     text-transform: uppercase;
+}
+
+.pricing {
+    font-size: 13px;
+    color: #c0bfbb;
+    line-height: 2;
+}
+
+.pricing strong {
+    color: #fff;
+    font-weight: 700;
+    margin-right: 5px;
+}
+
+.pricing .price {
+    color: #fff;
+    font-weight: 600;
+}
+
+.pricing .trial {
+    color: #a5c99a;
+    font-size: 11px;
+    font-weight: 600;
+    background: rgba(165, 201, 154, 0.10);
+    padding: 4px 7px;
+    border-radius: 4px;
+    white-space: nowrap;
+}
+
+.pricing .divider {
+    color: #777;
 }
 
 /* ANIMATIONS */
